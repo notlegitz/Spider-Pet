@@ -1,0 +1,20 @@
+ACUERDO DE LICENCIA DE USUARIO FINAL Y TÉRMINOS DE USO (EULA)
+Aplicación: Spider-Pet & EVIE Control Center
+Desarrollador: LegIT © 2026
+
+POR FAVOR, LEA DETENIDAMENTE ESTE CONTRATO ANTES DE CONTINUAR CON LA INSTALACIÓN.
+
+1. DECLARACIÓN DE FASE BETA Y PRUEBAS
+El software "Spider-Pet" se encuentra actualmente en Fase Beta (Versión 2026.27.03). Al instalar este programa, usted reconoce y acepta que:
+a) El programa es una versión preliminar de evaluación y pruebas.
+b) Puede contener errores de rendimiento, glitches visuales o funciones incompletas.
+c) El desarrollador (LegIT) no se hace responsable por inconvenientes menores derivados del uso de este software preliminar.
+
+2. DERECHOS DE AUTOR Y PROPIEDAD INTELECTUAL (COPYRIGHT)
+Todo el código fuente, la arquitectura de integración, la interfaz de la consola EVIE y los algoritmos de comportamiento pertenecen en su totalidad a LegIT © 2026. Todos los derechos reservados.
+Los personajes de "Spider-Man" y "Spider-Gwen" son marcas registradas y propiedad intelectual de Marvel Entertainment / Disney. Este programa ha sido creado sin fines de lucro, con propósitos exclusivamente recreativos, de entretenimiento y personalización gráfica.
+
+3. PRIVACIDAD Y SEGURIDAD
+Spider-Pet NO recopila, almacena ni transmite datos personales de su ordenador. La detección automática de rutas (Steam, Spotify, R.E.P.O) se realiza de forma 100% local en su sistema operativo para garantizar total seguridad y privacidad.
+
+Al hacer clic en "Acepto el acuerdo", usted declara estar de acuerdo con estos términos y acepta participar en la prueba de esta versión Beta.
